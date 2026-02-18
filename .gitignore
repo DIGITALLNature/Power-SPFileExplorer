@@ -15,3 +15,7 @@
 
 # MSBuild Binary and Structured Log
 *.binlog
+
+_DEP
+
+~/Library/Microsoft/PowerAppsCli
